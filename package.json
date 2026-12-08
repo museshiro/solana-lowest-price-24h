@@ -1,0 +1,1 @@
+{"description":"Prediction: Solana's lowest price in the next 24 hours (make.fun bounty)","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"solana-lowest-price-24h","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
